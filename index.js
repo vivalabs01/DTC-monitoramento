@@ -1874,7 +1874,7 @@ app.get("/admin", async (_req, res) => {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Alvance Service - Spy — Admin</title>
+<title>Alavance Service - Spy — Admin</title>
 <style>
 :root{--bg:#0a0a14;--surface:#12121f;--border:#23233f;--text:#f0f0fa;--muted:#7a7a98;--accent:#7c6fff;--up:#34d399;--down:#fb7185}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -1959,7 +1959,7 @@ ${CSS_VIRAL_ADMIN}
   </div>
 </div>
 <div class="hdr">
-  <h1>⚙️ Admin — Alvance Service - Spy</h1>
+  <h1>⚙️ Admin — Alavance Service - Spy</h1>
   <div style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap">
     <a href="/dashboard" style="font-size:13px;color:var(--accent);text-decoration:none;border:1px solid var(--accent);padding:7px 16px;border-radius:8px">← Ver Dashboard</a>
     <a href="/funis" style="font-size:13px;color:var(--accent);text-decoration:none;border:1px solid var(--accent);padding:7px 16px;border-radius:8px">🔀 Ver Mapa de Funis</a>
@@ -3147,7 +3147,7 @@ app.get("/funis", async (_req, res) => {
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mapa de Funis — Alvance Service - Spy</title>
+<title>Mapa de Funis — Alavance Service - Spy</title>
 <style>
 :root{--bg:#0a0a14;--surface:#12121f;--border:#23233f;--text:#f0f0fa;--text2:#b8b8d0;--muted:#7a7a98;--accent:#7c6fff;--up:#34d399;--down:#fb7185}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -3389,7 +3389,7 @@ app.get("/dashboard", async (_req, res) => {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Alvance Service - Spy</title>
+<title>Alavance Service - Spy</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
 :root{--bg:#0a0a14;--surface:#12121f;--surface2:#171728;--border:#23233f;--text:#f0f0fa;--text2:#b8b8d0;--muted:#7a7a98;--accent:#7c6fff;--up:#34d399;--up2:#10b981;--down:#fb7185;--flat:#8888aa;--hot:#a78bfa}
@@ -3656,7 +3656,7 @@ ${CSS_VIRAL_DASHBOARD}
 
 <div class="hdr">
   <div>
-    <h1>📊 Alvance Service - Spy</h1>
+    <h1>📊 Alavance Service - Spy</h1>
     <div class="hdr-sub" id="upd"></div>
   </div>
   <div style="margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:8px">
@@ -3730,7 +3730,7 @@ ${CSS_VIRAL_DASHBOARD}
 
 <dialog class="report-dialog" id="manual-report-dialog" aria-labelledby="manual-report-title" aria-describedby="manual-report-subtitle manual-report-status">
   <div class="report-dialog-shell">
-    <header class="report-head"><div><div class="dialog-eyebrow">Alvance Service - Spy · RESULTADO</div><h2 id="manual-report-title">Relatório da checagem</h2><p id="manual-report-subtitle"></p></div><button type="button" class="dialog-close" id="manual-report-close" aria-label="Fechar relatório e quadro de checagem">×</button></header>
+    <header class="report-head"><div><div class="dialog-eyebrow">Alavance Service - Spy · RESULTADO</div><h2 id="manual-report-title">Relatório da checagem</h2><p id="manual-report-subtitle"></p></div><button type="button" class="dialog-close" id="manual-report-close" aria-label="Fechar relatório e quadro de checagem">×</button></header>
     <div class="report-status" id="manual-report-status"></div>
     <div class="report-metrics" id="manual-report-metrics"></div>
     <section class="report-results-section"><header><h3>Resultado por item monitorado</h3><span id="manual-report-results-count"></span></header><div class="report-results" id="manual-report-results"></div></section>

@@ -1,5 +1,5 @@
 -- ============================================================================
--- SCHEMA — MONITORAMENTO DE META ADS & MAPEAMENTO DE FUNIS (Alvance Service - Spy)
+-- SCHEMA — MONITORAMENTO DE META ADS & MAPEAMENTO DE FUNIS (Alavance Service - Spy)
 -- Compatível com PostgreSQL / Supabase
 -- ============================================================================
 -- Snapshot do schema tal como é criado/mantido por initDb() em index.js.

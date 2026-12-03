@@ -1,4 +1,4 @@
-# Alvance Service - Spy — Meta Ads Library Monitor
+# Alavance Service - Spy — Meta Ads Library Monitor
 
 Scraper para monitorar anúncios ativos na Biblioteca de Anúncios do Meta.
 
