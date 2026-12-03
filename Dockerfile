@@ -1,19 +1,17 @@
-FROM mcr.microsoft.com/playwright:v1.44.0-jammy
+FROM mcr.microsoft.com/playwright:v1.61.1-jammy
 
 WORKDIR /app
 
-# Copy package files
-COPY package.json ./
+# Install the exact dependency versions recorded in the lockfile.
+COPY package.json package-lock.json ./
+RUN npm ci
 
-# Install dependencies
-RUN npm install
-
-# Install Playwright browsers
-RUN npx playwright install chromium
-
-# Copy source
-ARG CACHEBUST=15
+# Copy application source.
 COPY index.js ./src/index.js
+COPY scrape-orchestration.js ./src/scrape-orchestration.js
+COPY monitoring-input.js ./src/monitoring-input.js
+COPY viral-posts.js ./src/viral-posts.js
+COPY viral-web.js ./src/viral-web.js
 
 # Expose port
 EXPOSE 3000
